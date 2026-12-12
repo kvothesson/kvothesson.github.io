@@ -14,6 +14,7 @@ Cada proyecto vive en su propio repositorio y se publica en https://kvothesson.c
 - [Habemus Fieles](https://kvothesson.com/habemus/): incremental del Papa que llega en papamóvil y convierte a los argentinos sobre el mapa real de Palermo.
 - [Generala maldita](https://kvothesson.com/generala-maldita/): roguelike de dados; ocho mesas de generala contra el Mandinga en una pulpería.
 - [Desarmadero](https://kvothesson.com/desarmadero/): combate de autos en pixel art; ocho entran a un desarmadero de noche y uno sale andando, con armas, un camión que cruza la ruta y una prensa que aplasta.
+- [La Guardia](https://kvothesson.com/la-guardia/): terror de buscar la anomalía; sos el sereno de un museo de ciencias naturales de pueblo y en cada ronda decidís si la sala está igual o si algo cambió. Tres salas, treinta anomalías y dos finales.
 - [Radio Austral](https://kvothesson.com/radio/): música generativa en el navegador (cumbia glitch, milonga cyberpunk, folklore electrónico) que nunca suena igual.
 
 ## Herramientas
